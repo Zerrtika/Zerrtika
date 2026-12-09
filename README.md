@@ -21,7 +21,7 @@ Based in Tallinn, Estonia. Open to Data Engineering and AI Engineering roles.
 
 ## Stack
 
-`Python` `SQL` `Teradata` `Oracle` `MariaDB` `MySQL` `PostgreSQL` `SQLite` `Redis` `Valkey` `Docker` `Linux` `macOS` `Windows` `Sanic` `Flask` `Tailwind` `Go` `Swift` `LLM APIs` `OpenRouter`
+`SQL` `Teradata` `Oracle` `MariaDB` `MySQL` `PostgreSQL` `SQLite` `Redis` `Valkey` `Python` `Java` `PHP` `JavaScript` `Go` `Swift` `Sanic` `Flask` `Tailwind` `Linux` `macOS` `Windows` `Docker` `LLM APIs` `OpenRouter`
 
 ## Contact
 

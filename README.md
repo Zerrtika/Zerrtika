@@ -5,9 +5,9 @@ Based in Tallinn, Estonia. Open to Data Engineering and AI Engineering roles.
 
 ## What I do
 
-- **Data:** ETL operations, SQL (Teradata, Oracle, MariaDB/MySQL/Postgres), Python automation, data quality, Linux. I like the unglamorous part of the stack — the job that fails quietly and the schema that drifted.
+- **Data:** ETL operations, SQL (Teradata, Oracle, MariaDB, MySQL, Postgres), Python automation, data quality, Linux. I like the unglamorous part of the stack — the job that fails quietly and the schema that drifted.
 - **AI engineering:** LLM API integrations and AI-assisted development. I ship with AI as a tool, not a buzzword.
-- **Systems:** Python (Sanic framework), Docker, PostgreSQL/SQLite, Redis/Valkey, Go workers, REST APIs.
+- **Systems:** Python (Sanic, Flask), Docker, PostgreSQL and SQLite, Redis and Valkey, Go workers, REST APIs.
 
 ## Projects
 
@@ -21,7 +21,7 @@ Based in Tallinn, Estonia. Open to Data Engineering and AI Engineering roles.
 
 ## Stack
 
-`Python` `SQL` `Teradata` `Oracle` `MariaDB` `PostgreSQL` `SQLite` `Redis` `Docker` `Linux` `Sanic` `Go` `Swift` `LLM APIs` `OpenRouter`
+`Python` `SQL` `Teradata` `Oracle` `MariaDB` `MySQL` `PostgreSQL` `SQLite` `Redis` `Valkey` `Docker` `Linux` `macOS` `Windows` `Sanic` `Flask` `Tailwind` `Go` `Swift` `LLM APIs` `OpenRouter`
 
 ## Contact
 

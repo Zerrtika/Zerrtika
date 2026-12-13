@@ -17,7 +17,7 @@ Based in Tallinn, Estonia. Open to Data Engineering and AI Engineering roles.
 | [zerrkit_plugins](https://github.com/Zerrtika/zerrkit_plugins) | Plugin catalogue: Docker, reverse proxy, database, firewall, SSH, system monitoring. |
 | [zerrkit_worker](https://github.com/Zerrtika/zerrkit_worker) | Go worker for remote Docker nodes — signed Compose deployments over SSH. |
 | [zerrkit_logger](https://github.com/Zerrtika/zerrkit_logger) | Structured logging service for ZerrKit, written in Go. |
-| [Menubar OpenRouter Widget](https://github.com/Zerrtika/menubar_openrouter) | Dependency-free macOS menubar app showing OpenRouter credits. Swift, URLSession, Keychain secret storage. |
+| [Menubar OpenRouter Widget](https://github.com/Zerrtika/openrouter-menubar-widget) | macOS menu bar app that keeps the OpenRouter credit balance of up to five accounts in view. Swift, URLSession, one Keychain key per account, MIT license. 0.0.1 ships as a DMG from GitHub Releases. |
 
 ## Stack
 

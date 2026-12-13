@@ -25,4 +25,4 @@ Based in Tallinn, Estonia. Open to Data Engineering and AI Engineering roles.
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/zerrtika/ · Projects: https://zerrkit.com
+LinkedIn: https://www.linkedin.com/in/zerrtika/
